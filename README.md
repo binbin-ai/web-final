@@ -43,6 +43,7 @@
 | imzero281 | https://github.com/imzero281/web-final/pull/9 |
 | hagg0707 | https://github.com/hagg0707/web-final/pull/5 |
 | tnals0522 | https://github.com/tnals0522/web-final/pull/3 |
+| nazign | https://github.com/nazign/web-final/pull/8 |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
@@ -52,6 +53,8 @@
 | tnals0522 | MUPICK | https://github.com/binbin-ai/web-final/pull/3 |
 | nan041768-ui | 과몰입보드 | https://github.com/binbin-ai/web-final/pull/4 |
 | 030-4aud | SNS 인증 | https://github.com/binbin-ai/web-final/pull/5 |
+| Lunar3827 | 독서의 즐거움 | https://github.com/binbin-ai/web-final/pull/8 |
+| nazign | 날씨네(Nal-cine) | https://github.com/binbin-ai/web-final/pull/7 |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 : 아직 없음

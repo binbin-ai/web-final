@@ -7,6 +7,8 @@ const CONFIG = {
     { id: "030-4aud", name: "SNS 인증" },
     { id: "imzero281", name: "옷씨" },
     { id: "nan041768-ui", name: "과몰입보드" },
-    { id: "tnals0522", name: "MUPICK" }
+    { id: "tnals0522", name: "MUPICK" },
+    { id: "lunar3827", name: "독서의 즐거움" },
+    { id: "nazign", name: "날씨네(Nal-cine)" }
   ]
 };
